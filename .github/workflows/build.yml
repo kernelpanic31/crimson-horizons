@@ -37,7 +37,7 @@ jobs:
       - name: Upload built JAR artifact
         uses: actions/upload-artifact@v4
         with:
-          name: vmc-dh-compat-jar
+          name: crimson-horizons-jar
           path: build/libs/*.jar
 
       - name: Create GitHub Release on tag

@@ -1,23 +1,26 @@
 {
   "schemaVersion": 1,
-  "id": "vmc_dh_compat",
+  "id": "crimson_horizons",
+  "provides": [
+    "vmc_dh_compat"
+  ],
   "version": "${version}",
-  "name": "VulkanMod / Distant Horizons Compat (DepthFix)",
-  "description": "Makes Distant Horizons render under VulkanMod with Vulkan [0,1] depth range, remapped depth compositing, and safe Vanilla Fade, plus Beryl shader integration.",
+  "name": "Crimson Horizons",
+  "description": "Depth-fixed compatibility bridge between VulkanMod and Distant Horizons (+ optional Beryl shaders) for Minecraft 26.1.2 Fabric. Fork of vmc-dh-compat.",
   "authors": [
-    "Phatdog731"
+    "Phatdog731",
+    "kernelpanic31"
   ],
   "contributors": [
-    "kernelpanic31",
     "Braffolk (depth composite reference)"
   ],
   "contact": {
-    "homepage": "https://github.com/kernelpanic31/vmc-dh-compat",
-    "sources": "https://github.com/kernelpanic31/vmc-dh-compat",
-    "issues": "https://github.com/kernelpanic31/vmc-dh-compat/issues"
+    "homepage": "https://github.com/kernelpanic31/crimson-horizons",
+    "sources": "https://github.com/kernelpanic31/crimson-horizons",
+    "issues": "https://github.com/kernelpanic31/crimson-horizons/issues"
   },
   "license": "MIT",
-  "icon": "assets/vmc_dh_compat/icon.png",
+  "icon": "assets/crimson_horizons/icon.png",
   "environment": "client",
   "entrypoints": {
     "client": [
@@ -26,7 +29,7 @@
   },
   "mixins": [
     {
-      "config": "vmc_dh_compat.mixins.json",
+      "config": "crimson_horizons.mixins.json",
       "environment": "client"
     }
   ],

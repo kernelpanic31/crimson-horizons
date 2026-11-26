@@ -1,8 +1,8 @@
-# Vulkan-Distant Horizons Compat (`vmc-dh-compat`) — Depth-Fix Fork
+# Crimson Horizons
 
-Compatibility bridge enabling **Distant Horizons** LOD rendering alongside **VulkanMod** (and optional **Beryl** shader support) on **Minecraft 26.1.2 (Fabric)**.
+Depth-fixed compatibility bridge between **VulkanMod** and **Distant Horizons** (+ optional **Beryl** shaders) for **Minecraft 26.1.2 (Fabric)**.
 
-This maintained fork (`kernelpanic31/vmc-dh-compat`) builds on the original `vmc-dh-compat` by **Phatdog731** and incorporates architectural depth-compositing fixes inspired by **Braffolk** (`Braffolk/distant-horizons-vulkanmod`) to eliminate LOD depth bleed-through, Z-fighting, screen-edge artifacts, and SSAO normal inversion under VulkanMod `0.6.8+26.1.2`.
+Maintained at [`kernelpanic31/crimson-horizons`](https://github.com/kernelpanic31/crimson-horizons), this fork builds upon the original `vmc-dh-compat` by **Phatdog731** and incorporates architectural depth-compositing fixes inspired by **Braffolk** (`Braffolk/distant-horizons-vulkanmod`) to eliminate LOD depth bleed-through, Z-fighting, screen-edge artifacts, and SSAO normal inversion under VulkanMod `0.6.8+26.1.2`.
 
 ---
 
@@ -19,7 +19,7 @@ This maintained fork (`kernelpanic31/vmc-dh-compat`) builds on the original `vmc
 
 ---
 
-## What Was Fixed in This Fork (`0.2.2+mc26.1.2`)
+## What Was Fixed (`0.2.2+mc26.1.2`)
 
 1. **Vulkan `[0, 1]` Depth Range Alignment (`BlazeDhRenderApiDefinitionMixin`, `RenderUtilMixin`)**
    - Aligned `getDepthRange()` with `VkGpuDevice.isZZeroToOne()` (`ZERO_TO_ONE` instead of `NEG_ONE_TO_POS_ONE`).
@@ -44,14 +44,14 @@ This maintained fork (`kernelpanic31/vmc-dh-compat`) builds on the original `vmc
 .\gradlew.bat build
 ```
 
-The compiled mod JAR is output to `build/libs/vmc-dh-compat-<version>.jar`.
+The compiled mod JAR is output to `build/libs/crimson-horizons-<version>.jar`.
 
 ---
 
 ## Credits & License
 
-- **Original mod:** `vmc-dh-compat` by **Phatdog731**
-- **Depth-compositing reference:** **Braffolk** (`Braffolk/distant-horizons-vulkanmod`)
-- **26.1.2 Depth-Fix Fork & Maintenance:** **kernelpanic31**
+- **Original mod (`vmc-dh-compat`):** **Phatdog731**
+- **Depth-compositing reference (`distant-horizons-vulkanmod`):** **Braffolk**
+- **Crimson Horizons (`26.1.2` Depth-Fix Fork):** **kernelpanic31**
 
 Licensed under the [MIT License](LICENSE).

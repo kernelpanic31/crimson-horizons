@@ -1,0 +1,28 @@
+{
+  "required": true,
+  "package": "io.github.compat.vmcdh.mixin",
+  "plugin": "io.github.compat.vmcdh.mixin.VmcDhMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "GenericObjectRendererMixin",
+    "GLSLParserMixin",
+    "GraphicsPipelineMixin",
+    "UniformMixin",
+    "VkGpuDeviceMixin",
+    "WorldRendererMixin",
+    "dh.BlazeDhMetaRendererMixin",
+    "dh.BlazeDhRenderApiDefinitionMixin",
+    "dh.BlazeVanillaFadeRendererMixin",
+    "dh.RenderUtilMixin",
+    "beryl.ClientApiMixin",
+    "beryl.RenderingPipelineAccessor",
+    "beryl.RenderingPipelineMixin",
+    "beryl.ShaderLoadUtilMixin",
+    "beryl.UniformsMixin",
+    "beryl.VkCommandEncoderMixin",
+    "beryl.VkRenderPassAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "vmc_dh_compat",
+  "version": "${version}",
+  "name": "VulkanMod / Distant Horizons Compat (DepthFix)",
+  "description": "Makes Distant Horizons render under VulkanMod with Vulkan [0,1] depth range, remapped depth compositing, and safe Vanilla Fade, plus Beryl shader integration.",
+  "authors": [
+    "Phatdog731"
+  ],
+  "contributors": [
+    "kernelpanic31",
+    "Braffolk (depth composite reference)"
+  ],
+  "contact": {
+    "homepage": "https://github.com/kernelpanic31/vmc-dh-compat",
+    "sources": "https://github.com/kernelpanic31/vmc-dh-compat",
+    "issues": "https://github.com/kernelpanic31/vmc-dh-compat/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/vmc_dh_compat/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "io.github.compat.vmcdh.VmcDhCompat"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "vmc_dh_compat.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.2",
+    "minecraft": "~26.1",
+    "java": ">=25",
+    "vulkanmod": "*",
+    "distanthorizons": ">=3.3"
+  },
+  "suggests": {
+    "beryl": "*"
+  }
+}
